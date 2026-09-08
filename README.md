@@ -2,54 +2,49 @@
 
 # Hi, I'm Swapnil Patil 👋
 
-### Remote WordPress Developer · Website Designer · Graphic Designer
+### WordPress Developer · Website Designer · Graphic Designer
 
-I build **fast, clear, mobile-friendly, and easy-to-manage websites** for businesses, startups, and professionals.
+I run [Swap Design](https://swapdesign.co.in/), where I build websites for people who want a clear online presence without a complicated process.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-swapdesign.co.in-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swapdesign.co.in/)[![LinkedIn](https://img.shields.io/badge/LinkedIn-Swap%20Design-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/swap-design1/)[![Gmail](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swapnil@swapdesign.co.in)[![Instagram](https://img.shields.io/badge/Instagram-@swap__design-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/swap_design/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-swapdesign.co.in-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swapdesign.co.in/)[![LinkedIn](https://img.shields.io/badge/LinkedIn-Swap%20Design-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/swap-design1/)[![Instagram](https://img.shields.io/badge/Instagram-@swap__design-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/swap_design/)
 
 </div>
 
 ---
 
-## About Me
+## A little about me
 
-I’m **Swapnil Patil**, the person behind [Swap Design](https://swapdesign.co.in/). I work remotely with clients across India and worldwide, helping them create professional digital experiences without unnecessary complexity.
+I’m Swapnil, based in India and working remotely with businesses in India and abroad. Most of my work starts with a simple problem: a website is slow, difficult to update, confusing on mobile, or no longer feels like the business it represents.
 
-My approach combines **strategy, design, development, performance, and ongoing support**—so a website not only looks good, but also works well for the business behind it.
+I design and build the site, sort out the WordPress setup, and stay available after launch when something needs changing. I prefer working directly with clients rather than passing a project between sales, design, and development teams.
 
-- 🔭 Currently working on: **Business websites, WordPress projects, redesigns, and digital experiences**
+- I’m currently working on **WordPress websites, redesigns, landing pages, and online stores**
 
-- 🌱 Currently improving: **Website performance, technical SEO, accessibility, and modern UI/UX**
+- My day-to-day work includes **website design, WordPress development, maintenance, speed, and technical SEO**
 
-- 💬 Ask me about: **WordPress, WooCommerce, Shopify, website design, landing pages, speed optimization, and technical SEO**
+- I also work on **logos, brand graphics, and UI/UX for websites**
 
-- 🤝 Available for: **Website development, redesigns, maintenance, branding, and long-term support**
+- I’m based in **India** and work with clients **worldwide**
 
-- 📍 Based in: **India · Working remotely worldwide**
+- Email: [**swapnil@swapdesign.co.in**](mailto:swapnil@swapdesign.co.in)
 
-- 📫 Reach me at: [**swapnil@swapdesign.co.in**](mailto:swapnil@swapdesign.co.in)
+## What I usually help with
 
----
+- New WordPress websites and redesigns
 
-## What I Do
+- WooCommerce and Shopify stores
 
-| Service | What I help with |
-| --- | --- |
-| **WordPress Development** | Business websites, custom pages, blogs, and manageable content systems |
-| **Website Design & Redesign** | Clear layouts, stronger user journeys, and responsive experiences |
-| **WooCommerce & Shopify** | Practical online stores and product experiences |
-| **Landing Page Design** | Focused pages that explain the offer and encourage action |
-| **Speed & Performance** | Faster loading, cleaner structure, and better real-world usability |
-| **Security & Maintenance** | Updates, backups, hardening, fixes, and ongoing support |
-| **Technical SEO** | A cleaner technical foundation for search visibility |
-| **Brand & Graphic Design** | Logos, visual identity, and supporting brand graphics |
+- Landing pages for a specific service or campaign
 
----
+- Speed problems, security updates, migrations, and maintenance
 
-## Tools & Technologies
+- Technical SEO and mobile usability
 
-Tech-stack icons are provided as SVGs by [Devicon](https://devicon.dev/).
+- Logo, branding, and supporting graphics
+
+A website does not need to be full of features to work well. It needs to make sense to the person visiting it—and be manageable for the person running the business.
+
+## Tools I use
 
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg" alt="WordPress" width="42" height="42" />
@@ -59,66 +54,34 @@ Tech-stack icons are provided as SVGs by [Devicon](https://devicon.dev/).
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="42" height="42" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="42" height="42" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" width="42" height="42" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/shopify/shopify-original.svg" alt="Shopify" width="42" height="42" />
+  <img src="https://cdn.simpleicons.org/shopify/95BF47" alt="Shopify" width="42" height="42" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="42" height="42" />
 </p>
 
 `WordPress` · `PHP` · `JavaScript` · `HTML5` · `CSS3` · `MySQL` · `WooCommerce` · `Shopify` · `Git` · `Technical SEO` · `UI/UX`
 
----
+## How I approach a project
 
-## My Work Principles
+First, I try to understand what the business needs the website to do. Then I work through the pages, content, layout, and technical setup before building.
 
-- **Clarity first:** Every page should answer the visitor’s questions and make the next step obvious.
+I check the important parts on phone and desktop, keep an eye on loading speed, and make sure the owner can update the site later. A launch is not the end of the project—small fixes and updates often matter just as much afterwards.
 
-- **Built for real devices:** Responsive layouts that work across phones, tablets, and desktops.
+## My work
 
-- **Performance matters:** Fast-loading pages create a better experience for people and businesses.
+[![View My Work](https://img.shields.io/badge/View%20My%20Work-swapdesign.co.in%2Four--work-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swapdesign.co.in/our-work)
 
-- **Easy to manage:** Websites should remain practical to update after launch.
+## GitHub activity
 
-- **Direct communication:** You work directly with the person planning, designing, and building your website.
+The cards below are generated by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats).
 
-- **Support beyond launch:** Updates, improvements, fixes, and maintenance when you need them.
+![Swapnil's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=swapnil-patil707&show_icons=true&theme=radical&hide_border=true&cache_seconds=1800)
 
----
+![Top languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=swapnil-patil707&layout=compact&theme=radical&hide_border=true&cache_seconds=1800)
 
-## Selected Work
+## Want to discuss a project?
 
-Explore my work and case studies on the [Swap Design website](https://swapdesign.co.in/our-work/).
-
-- [IAF Product Provider Website](https://swapdesign.co.in/our-work/iaf-product-provider-website/)
-
-- [LAMAX Website](https://swapdesign.co.in/our-work/lamax-website/)
-
-- [Swap Design Website](https://swapdesign.co.in/)
-
----
-
-## GitHub Stats
-
-These cards are generated by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats).
+If you have a new website in mind—or an existing one that needs attention—[send me the details](https://swapdesign.co.in/contact-us/).
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=swapnil-patil707&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Swapnil's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnil-patil707&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<sub>Swap Design · Built and maintained by Swapnil Patil</sub>
 </p>
-
----
-
-## Let’s Work Together
-
-Need a new website, a redesign, branding, or ongoing WordPress support?
-
-[**Start a conversation with Swap Design →**](https://swapdesign.co.in/contact-us/)
-
-<p align="center">
-<sub>Designed and built with clarity by Swapnil Patil · Swap Design</sub>
-</p> <!--
-  Social links:
-  Website: https://swapdesign.co.in/
-  LinkedIn: https://www.linkedin.com/company/swap-design1/
-  Instagram: https://www.instagram.com/swap_design/
-  Facebook: https://www.facebook.com/swapdesign707
-  X/Twitter: https://twitter.com/swap_design1
--->
