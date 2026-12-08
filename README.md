@@ -4,7 +4,7 @@
 
 ### WordPress Developer · Website Designer · Graphic Designer
 
-I run [Swap Design](https://swapdesign.co.in/), where I build websites for people who want a clear online presence without a complicated process.
+I run [Swap Design](https://swap-design.com), where I build websites for people who want a clear online presence without a complicated process.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-swapdesign.co.in-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://swapdesign.co.in/)[![LinkedIn](https://img.shields.io/badge/LinkedIn-Swap%20Design-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/swap-design1/)[![Instagram](https://img.shields.io/badge/Instagram-@swap__design-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/swap_design/)
 
